@@ -6,7 +6,7 @@
    "vendor": "Amazon SES",
    "id": "amazon-ses",
    "source": "https://aws.amazon.com/ses/pricing/",
-   "checked": "2026-11-20",
+   "checked": "2026-12-14",
    "plans": [
     {
      "plan": "A la carte",
@@ -32,7 +32,7 @@
    "vendor": "Resend",
    "id": "resend",
    "source": "https://resend.com/pricing",
-   "checked": "2026-11-20",
+   "checked": "2026-12-14",
    "plans": [
     {
      "plan": "Free",
@@ -94,7 +94,7 @@
    "vendor": "Postmark",
    "id": "postmark",
    "source": "https://postmarkapp.com/pricing",
-   "checked": "2026-11-20",
+   "checked": "2026-12-14",
    "plans": [
     {
      "plan": "Free",
@@ -236,7 +236,7 @@
    "vendor": "Mailgun",
    "id": "mailgun",
    "source": "https://www.mailgun.com/pricing/",
-   "checked": "2026-11-20",
+   "checked": "2026-12-14",
    "plans": [
     {
      "plan": "Basic 10k",
@@ -262,7 +262,7 @@
    "vendor": "MailerSend",
    "id": "mailersend",
    "source": "https://www.mailersend.com/pricing",
-   "checked": "2026-11-20",
+   "checked": "2026-12-14",
    "plans": [
     {
      "plan": "Free",
@@ -354,7 +354,7 @@
    "vendor": "Mailtrap",
    "id": "mailtrap",
    "source": "https://mailtrap.io/pricing/",
-   "checked": "2026-11-20",
+   "checked": "2026-12-14",
    "plans": [
     {
      "plan": "Free",
@@ -422,7 +422,7 @@
    "vendor": "SMTP2GO",
    "id": "smtp2go",
    "source": "https://www.smtp2go.com/pricing/",
-   "checked": "2026-11-20",
+   "checked": "2026-12-14",
    "plans": [
     {
      "plan": "Free",
@@ -432,9 +432,9 @@
     },
     {
      "plan": "Starter 10k",
-     "base": 10,
+     "base": 15,
      "incl": 10000,
-     "over": 1.0
+     "over": 1.2
     },
     {
      "plan": "Professional 100k",
