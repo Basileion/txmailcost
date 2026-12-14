@@ -1,5 +1,5 @@
 [
- {"id":"amazon-ses","name":"Amazon SES","source":"https://aws.amazon.com/ses/pricing/","checked":"2026-11-20","read":"full",
+ {"id":"amazon-ses","name":"Amazon SES","source":"https://aws.amazon.com/ses/pricing/","checked":"2026-12-14","read":"full",
   "free":"No permanent free tier. New AWS customers get up to $200 in Free Tier credits that can apply to SES (per the SES pricing page).",
   "notes":["Since Jul 21, 2026, new SES accounts (and account-region pairs with no metered SES use since Jun 1, 2025) start on the Essentials plan at $0.16 per 1,000 emails. A la carte pricing is $0.10 per 1,000 and can be chosen at any time.","Attachment data is billed at $0.12 per GB on top of the per-email rate.","Pro plan adds a $105 per account per region monthly fee; Enterprise adds $500."],
   "plans":[
@@ -7,7 +7,7 @@
    {"plan":"Essentials plan (new-account default)","base":0,"incl":0,"over":0.16,"calc":true,"trap":true},
    {"plan":"Pro plan","base":105,"incl":0,"over":0.22,"calc":true}
   ]},
- {"id":"resend","name":"Resend","source":"https://resend.com/pricing","checked":"2026-11-20","read":"full",
+ {"id":"resend","name":"Resend","source":"https://resend.com/pricing","checked":"2026-12-14","read":"full",
   "free":"Free: 3,000 emails a month, capped at 100 a day.",
   "notes":["Dedicated IP is a $30/mo add-on on Scale, for senders above 3,000 emails a day.","Monthly billing only; no annual discount on self-serve plans."],
   "plans":[
@@ -21,7 +21,7 @@
    {"plan":"Scale 1.5M","base":825,"incl":1500000,"over":0.52,"calc":true},
    {"plan":"Scale 2.5M","base":1150,"incl":2500000,"over":0.46,"calc":true}
   ]},
- {"id":"postmark","name":"Postmark","source":"https://postmarkapp.com/pricing","checked":"2026-11-20","read":"full",
+ {"id":"postmark","name":"Postmark","source":"https://postmarkapp.com/pricing","checked":"2026-12-14","read":"full",
   "free":"Free developer plan: 100 emails a month, no overages, never expires.",
   "notes":["Tiers read from the pricing calculator on postmarkapp.com (Basic, Pro, Platform at 10k, 50k, 125k, 300k, 700k and 1.5M).","Dedicated IPs start at $50/mo per IP, for senders of 300,000+ emails a month on Pro or higher.","Bootstrapped companies can ask support for $75 in account credit (per the pricing FAQ)."],
   "plans":[
@@ -52,7 +52,7 @@
    {"plan":"Essentials 50K","base":19.95,"incl":50000,"over":1.30,"calc":true},
    {"plan":"Pro 100K","base":89.95,"incl":100000,"over":1.10,"calc":true}
   ]},
- {"id":"mailgun","name":"Mailgun","source":"https://www.mailgun.com/pricing/","checked":"2026-11-20","read":"partial",
+ {"id":"mailgun","name":"Mailgun","source":"https://www.mailgun.com/pricing/","checked":"2026-12-14","read":"partial",
   "free":"Free: 100 emails a day, 1 custom domain, 1 day of logs.",
   "notes":["Entry tiers only (Basic 10k, Foundation 50k, Scale 100k). Larger tiers sit behind the volume slider and were not readable, so larger volumes use the entry tier plus its published overage rate and may overstate cost.","Foundation and Scale are free for the first month.","Extra dedicated IPs are $59/IP/mo; one is included with Foundation 100k, Growth and Scale."],
   "plans":[
@@ -60,7 +60,7 @@
    {"plan":"Foundation 50k","base":35,"incl":50000,"over":1.30,"calc":true},
    {"plan":"Scale 100k","base":90,"incl":100000,"over":1.10,"calc":true}
   ]},
- {"id":"mailersend","name":"MailerSend","source":"https://www.mailersend.com/pricing","checked":"2026-11-20","read":"full",
+ {"id":"mailersend","name":"MailerSend","source":"https://www.mailersend.com/pricing","checked":"2026-12-14","read":"full",
   "free":"Free: 500 emails a month, 1 domain, 100 API requests a day.",
   "notes":["Monthly prices from the pricing calculator; paying yearly saves 10%.","Hobby is $7/mo monthly ($5.60/mo billed yearly) for 5,000 emails."],
   "plans":[
@@ -79,7 +79,7 @@
    {"plan":"Professional 1.5M","base":1350,"incl":1500000,"over":0.60,"calc":true},
    {"plan":"Professional 2M","base":1600,"incl":2000000,"over":0.50,"calc":true}
   ]},
- {"id":"mailtrap","name":"Mailtrap","source":"https://mailtrap.io/pricing/","checked":"2026-11-20","read":"full",
+ {"id":"mailtrap","name":"Mailtrap","source":"https://mailtrap.io/pricing/","checked":"2026-12-14","read":"full",
   "free":"Free: 4,000 emails a month, capped at 150 a day.",
   "notes":["Email Live Sending prices, billed monthly (yearly saves up to 20%).","Overage is $1.00/1k on Basic, $0.88 on Business, $0.55 on Enterprise, but Mailtrap caps overage per plan without publishing the cap, so totals here only use a tier whose quota covers the volume."],
   "plans":[
@@ -94,12 +94,12 @@
    {"plan":"Enterprise 1.5M","base":750,"incl":1500000,"over":null,"calc":true},
    {"plan":"Enterprise 2.5M","base":1250,"incl":2500000,"over":null,"calc":true}
   ]},
- {"id":"smtp2go","name":"SMTP2GO","source":"https://www.smtp2go.com/pricing/","checked":"2026-11-20","read":"partial",
+ {"id":"smtp2go","name":"SMTP2GO","source":"https://www.smtp2go.com/pricing/","checked":"2026-12-14","read":"partial",
   "free":"Free: 1,000 emails a month.",
   "notes":["Only the Starter 10k and Professional 100k tiers were readable; larger volumes use those tiers plus the published overage and may overstate cost.","Paying yearly gives 2 months free.","Professional includes a dedicated IP."],
   "plans":[
    {"plan":"Free","base":0,"incl":1000,"over":null,"calc":true},
-   {"plan":"Starter 10k","base":10,"incl":10000,"over":1.00,"calc":true},
+   {"plan":"Starter 10k","base":15,"incl":10000,"over":1.20,"calc":true},
    {"plan":"Professional 100k","base":75,"incl":100000,"over":0.85,"calc":true}
   ]}
 ]
